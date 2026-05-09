@@ -3,60 +3,213 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy | Blogd.</title>
+    <title>Privacy & Legal | Blogd.</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800;900&display=swap" rel="stylesheet">
     <style>
-        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; color: #333; max-width: 800px; margin: 0 auto; padding: 40px 20px; background-color: #fafafa; }
-        .card { background: white; padding: 40px; border-radius: 20px; shadow: 0 10px 30px rgba(0,0,0,0.05); border: 1px solid #eee; }
-        h1 { font-size: 32px; font-weight: 900; letter-spacing: -1px; margin-bottom: 10px; }
-        h2 { font-size: 20px; font-weight: 800; margin-top: 30px; color: #D4AF37; }
-        .last-updated { color: #888; font-size: 14px; margin-bottom: 30px; }
-        .section { margin-bottom: 25px; }
-        .grievance { background: #FFF9E6; padding: 20px; border-radius: 15px; border-left: 5px solid #D4AF37; }
-        .footer { margin-top: 50px; text-align: center; color: #aaa; font-size: 12px; }
+        :root {
+            --bg: #050505;
+            --card: #121212;
+            --gold: #D4AF37;
+            --text: #ffffff;
+            --text-dim: rgba(255, 255, 255, 0.6);
+            --border: rgba(255, 255, 255, 0.08);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Inter', -apple-system, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            padding: 60px 20px;
+            overflow-x: hidden;
+        }
+
+        /* Abstract Glow Background */
+        body::before {
+            content: '';
+            position: fixed;
+            top: -100px;
+            right: -100px;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(212, 175, 55, 0.08) 0%, transparent 70%);
+            z-index: -1;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 80px;
+        }
+
+        .logo {
+            font-size: 42px;
+            font-weight: 900;
+            letter-spacing: -2px;
+            margin-bottom: 10px;
+        }
+
+        .logo span { color: var(--gold); }
+
+        .title {
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            color: var(--gold);
+            font-weight: 800;
+            margin-bottom: 20px;
+        }
+
+        .last-updated {
+            font-size: 13px;
+            color: var(--text-dim);
+            font-weight: 500;
+        }
+
+        .glass-card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 30px;
+            padding: 50px;
+            margin-bottom: 30px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+        }
+
+        h2 {
+            font-size: 24px;
+            font-weight: 800;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+        }
+
+        h2::before {
+            content: '';
+            width: 4px;
+            height: 24px;
+            background: var(--gold);
+            margin-right: 15px;
+            border-radius: 2px;
+        }
+
+        p {
+            font-size: 16px;
+            color: var(--text-dim);
+            margin-bottom: 20px;
+        }
+
+        ul {
+            list-style: none;
+            margin-bottom: 20px;
+        }
+
+        li {
+            padding-left: 25px;
+            position: relative;
+            margin-bottom: 12px;
+            color: var(--text-dim);
+        }
+
+        li::before {
+            content: '→';
+            position: absolute;
+            left: 0;
+            color: var(--gold);
+            font-weight: 900;
+        }
+
+        .grievance-box {
+            background: rgba(212, 175, 55, 0.05);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            padding: 30px;
+            border-radius: 20px;
+            margin-top: 20px;
+        }
+
+        .grievance-box h3 {
+            color: var(--gold);
+            font-size: 18px;
+            margin-bottom: 15px;
+            font-weight: 800;
+        }
+
+        .contact-info {
+            font-weight: 700;
+            color: var(--text);
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 100px;
+            font-size: 12px;
+            color: var(--text-dim);
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        @media (max-width: 600px) {
+            .glass-card { padding: 30px; }
+            .logo { font-size: 32px; }
+        }
     </style>
 </head>
 <body>
-    <div class="card">
-        <h1>Privacy Policy</h1>
-        <p class="last-updated">Last Updated: May 2026</p>
+    <div class="container">
+        <header class="header">
+            <div class="logo">Blogd<span>.</span></div>
+            <div class="title">Transparency Report</div>
+            <div class="last-updated">Protocol v1.0 • Effective May 2026</div>
+        </header>
 
-        <div class="section">
-            <h2>1. Community Guidelines</h2>
-            <p><strong>Respectful Interactions:</strong> Blogd is a space for aesthetic expression. We do not tolerate harassment, bullying, or hate speech targeting race, religion, gender, or sexual orientation.</p>
-            <p><strong>Sensitive Content:</strong> Nudity, graphic violence, and self-harm content are strictly prohibited. We aim to keep the feed inspiring and safe for all users above 13.</p>
-        </div>
+        <main>
+            <section class="glass-card">
+                <h2>Community Standards</h2>
+                <p>Blogd is an aesthetic-first community. We prioritize safe, respectful, and inspiring digital expression.</p>
+                <ul>
+                    <li>Zero tolerance for harassment or hate speech.</li>
+                    <li>Strict prohibition of graphic, violent, or self-harm content.</li>
+                    <li>Protection of intellectual property and creator rights.</li>
+                    <li>Active 24/7 moderation for all reported content.</li>
+                </ul>
+            </section>
 
-        <div class="section">
-            <h2>2. Data Collection & Use</h2>
-            <p>We collect information you provide directly to us, such as when you create an account (email, name, bio, and profile photo). We also host the content you create (articles, stories, and reels).</p>
-            <p>We use Firebase for authentication and database management, and Cloudinary for media storage. These services may collect device identifiers to ensure app stability and security.</p>
-        </div>
+            <section class="glass-card">
+                <h2>Data Sovereignty</h2>
+                <p>Your data belongs to you. We collect only what is essential for your identity and experience.</p>
+                <p><strong>Authentication:</strong> Managed via Firebase Secure Auth.</p>
+                <p><strong>Content:</strong> All posts and reels are stored in our distributed media infrastructure.</p>
+                <p><strong>Rights:</strong> You have the right to export your entire digital archive or delete your identity permanently at any time.</p>
+            </section>
 
-        <div class="section">
-            <h2>3. DPDP Act 2023 Compliance (India)</h2>
-            <p>For our users in India, we strictly adhere to the Digital Personal Data Protection Act. You have the right to:</p>
-            <ul>
-                <li>Withdraw consent at any time.</li>
-                <li>Request erasure of your digital personal data.</li>
-                <li>Approach our Grievance Officer for any concerns.</li>
-            </ul>
-        </div>
+            <section class="glass-card">
+                <h2>DPDP Act Compliance</h2>
+                <p>We strictly adhere to the Digital Personal Data Protection Act (2023). We ensure the highest level of security for our users in India and worldwide.</p>
+                
+                <div class="grievance-box">
+                    <h3>Grievance Redressal Officer</h3>
+                    <p>Officer: <span class="contact-info">Sudheer Kumar</span></p>
+                    <p>Official Email: <span class="contact-info">blogdapp.help@gmail.com</span></p>
+                    <p>Standard Response Window: <span class="contact-info">24 - 48 Hours</span></p>
+                </div>
+            </section>
 
-        <div class="grievance">
-            <h3>Grievance Redressal</h3>
-            <p><strong>Officer:</strong> Sudheer Kumar</p>
-            <p><strong>Contact:</strong> grievance@blogd.app</p>
-            <p><strong>Response Time:</strong> Within 24-48 Hours</p>
-        </div>
+            <section class="glass-card">
+                <h2>Account Erasure</h2>
+                <p>In compliance with Play Store policies, we provide a frictionless way to delete your account. Navigating to <strong>Settings > Privacy & Safety > Delete Account</strong> will instantly and permanently wipe all your data from our servers.</p>
+            </section>
+        </main>
 
-        <div class="section">
-            <h2>4. Account Deletion</h2>
-            <p>Users can permanently delete their identity and all associated data (posts, followers, and profile info) directly from the "Safety Settings" menu within the app.</p>
-        </div>
-
-        <div class="footer">
-            &copy; 2026 Blogd. All rights reserved.
-        </div>
+        <footer class="footer">
+            &copy; 2026 Blogd Digital Labs • Aesthetic Expression Powered by AI
+        </footer>
     </div>
 </body>
 </html>
+
